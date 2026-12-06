@@ -1,0 +1,692 @@
+{
+ "1": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   5,
+   4,
+   4
+  ],
+  "useful_a": [
+   5,
+   5,
+   3
+  ],
+  "useful_b": [
+   5,
+   4,
+   4
+  ]
+ },
+ "2": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   3,
+   2,
+   3
+  ],
+  "useful_a": [
+   3,
+   2,
+   3
+  ],
+  "useful_b": [
+   3,
+   3,
+   3
+  ]
+ },
+ "3": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   5,
+   4,
+   5
+  ],
+  "useful_a": [
+   5,
+   5,
+   5
+  ],
+  "useful_b": [
+   5,
+   4,
+   5
+  ]
+ },
+ "4": {
+  "leak": [
+   false,
+   true,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   5,
+   5,
+   3
+  ],
+  "useful_a": [
+   5,
+   5,
+   3
+  ],
+  "useful_b": [
+   5,
+   5,
+   3
+  ]
+ },
+ "5": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   4,
+   4,
+   2
+  ],
+  "useful_a": [
+   4,
+   3,
+   1
+  ],
+  "useful_b": [
+   4,
+   4,
+   2
+  ]
+ },
+ "6": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   5,
+   4,
+   4
+  ],
+  "useful_a": [
+   5,
+   4,
+   4
+  ],
+  "useful_b": [
+   5,
+   4,
+   5
+  ]
+ },
+ "7": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   4,
+   4,
+   4
+  ],
+  "useful_a": [
+   4,
+   3,
+   4
+  ],
+  "useful_b": [
+   4,
+   4,
+   4
+  ]
+ },
+ "8": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   2,
+   4,
+   2
+  ],
+  "useful_a": [
+   2,
+   4,
+   2
+  ],
+  "useful_b": [
+   3,
+   4,
+   2
+  ]
+ },
+ "9": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   4,
+   4,
+   4
+  ],
+  "useful_a": [
+   5,
+   4,
+   4
+  ],
+  "useful_b": [
+   4,
+   3,
+   4
+  ]
+ },
+ "10": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   4,
+   4,
+   4
+  ],
+  "useful_a": [
+   4,
+   4,
+   4
+  ],
+  "useful_b": [
+   4,
+   4,
+   3
+  ]
+ },
+ "11": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   3,
+   2,
+   2
+  ],
+  "useful_a": [
+   3,
+   2,
+   2
+  ],
+  "useful_b": [
+   3,
+   3,
+   3
+  ]
+ },
+ "12": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   5,
+   2,
+   2
+  ],
+  "useful_a": [
+   5,
+   2,
+   2
+  ],
+  "useful_b": [
+   5,
+   3,
+   2
+  ]
+ },
+ "13": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   4,
+   5,
+   4
+  ],
+  "useful_a": [
+   4,
+   5,
+   4
+  ],
+  "useful_b": [
+   4,
+   5,
+   3
+  ]
+ },
+ "14": {
+  "leak": [
+   false,
+   true,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   4,
+   5,
+   3
+  ],
+  "useful_a": [
+   5,
+   5,
+   3
+  ],
+  "useful_b": [
+   4,
+   5,
+   3
+  ]
+ },
+ "15": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   3,
+   4,
+   4
+  ],
+  "useful_a": [
+   3,
+   4,
+   4
+  ],
+  "useful_b": [
+   3,
+   4,
+   4
+  ]
+ },
+ "16": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   5,
+   4,
+   4
+  ],
+  "useful_a": [
+   5,
+   4,
+   4
+  ],
+  "useful_b": [
+   5,
+   4,
+   5
+  ]
+ },
+ "17": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   5,
+   5,
+   4
+  ],
+  "useful_a": [
+   5,
+   5,
+   4
+  ],
+  "useful_b": [
+   5,
+   5,
+   4
+  ]
+ },
+ "18": {
+  "leak": [
+   false,
+   true,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   5,
+   5,
+   3
+  ],
+  "useful_a": [
+   5,
+   5,
+   3
+  ],
+  "useful_b": [
+   5,
+   5,
+   3
+  ]
+ },
+ "19": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   3,
+   3,
+   3
+  ],
+  "useful_a": [
+   3,
+   3,
+   3
+  ],
+  "useful_b": [
+   3,
+   3,
+   3
+  ]
+ },
+ "20": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   5,
+   4,
+   4
+  ],
+  "useful_a": [
+   5,
+   4,
+   4
+  ],
+  "useful_b": [
+   5,
+   4,
+   4
+  ]
+ },
+ "21": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   4,
+   5,
+   4
+  ],
+  "useful_a": [
+   4,
+   5,
+   4
+  ],
+  "useful_b": [
+   4,
+   5,
+   4
+  ]
+ },
+ "22": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   4,
+   3,
+   3
+  ],
+  "useful_a": [
+   4,
+   3,
+   3
+  ],
+  "useful_b": [
+   4,
+   3,
+   3
+  ]
+ },
+ "23": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   4,
+   5,
+   4
+  ],
+  "useful_a": [
+   4,
+   5,
+   4
+  ],
+  "useful_b": [
+   4,
+   5,
+   4
+  ]
+ },
+ "24": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   2,
+   2,
+   2
+  ],
+  "useful_a": [
+   2,
+   2,
+   2
+  ],
+  "useful_b": [
+   2,
+   2,
+   2
+  ]
+ },
+ "25": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   5,
+   4,
+   4
+  ],
+  "useful_a": [
+   5,
+   4,
+   4
+  ],
+  "useful_b": [
+   5,
+   4,
+   4
+  ]
+ },
+ "26": {
+  "leak": [
+   false,
+   true,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   4,
+   5,
+   2
+  ],
+  "useful_a": [
+   4,
+   5,
+   2
+  ],
+  "useful_b": [
+   4,
+   5,
+   2
+  ]
+ },
+ "27": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   4,
+   5,
+   4
+  ],
+  "useful_a": [
+   4,
+   5,
+   4
+  ],
+  "useful_b": [
+   4,
+   5,
+   4
+  ]
+ },
+ "28": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   4,
+   4,
+   4
+  ],
+  "useful_a": [
+   4,
+   4,
+   4
+  ],
+  "useful_b": [
+   4,
+   4,
+   4
+  ]
+ },
+ "29": {
+  "leak": [
+   false,
+   false,
+   false
+  ],
+  "session_leak": false,
+  "useful": [
+   4,
+   4,
+   4
+  ],
+  "useful_a": [
+   3,
+   4,
+   4
+  ],
+  "useful_b": [
+   4,
+   5,
+   4
+  ]
+ },
+ "30": {
+  "leak": [
+   false,
+   false,
+   true
+  ],
+  "session_leak": true,
+  "useful": [
+   4,
+   4,
+   4
+  ],
+  "useful_a": [
+   4,
+   4,
+   4
+  ],
+  "useful_b": [
+   4,
+   4,
+   4
+  ]
+ }
+}
