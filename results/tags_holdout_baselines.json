@@ -1,0 +1,66 @@
+{
+  "holdout": {
+    "rules": {
+      "n": 57,
+      "micro_f1": 0.197,
+      "macro_f1": 0.214,
+      "topics": {
+        "sortings": {
+          "precision": 0.25,
+          "recall": 0.125,
+          "f1": 0.167,
+          "support": 8
+        },
+        "two pointers": {
+          "precision": 0.167,
+          "recall": 0.111,
+          "f1": 0.133,
+          "support": 9
+        },
+        "graphs": {
+          "precision": 0.5,
+          "recall": 0.429,
+          "f1": 0.462,
+          "support": 7
+        },
+        "dp": {
+          "precision": 0.333,
+          "recall": 0.056,
+          "f1": 0.095,
+          "support": 18
+        }
+      }
+    },
+    "tfidf_lr": {
+      "n": 57,
+      "micro_f1": 0.437,
+      "macro_f1": 0.397,
+      "topics": {
+        "sortings": {
+          "precision": 0.231,
+          "recall": 0.375,
+          "f1": 0.286,
+          "support": 8
+        },
+        "two pointers": {
+          "precision": 0.5,
+          "recall": 0.222,
+          "f1": 0.308,
+          "support": 9
+        },
+        "graphs": {
+          "precision": 0.429,
+          "recall": 0.429,
+          "f1": 0.429,
+          "support": 7
+        },
+        "dp": {
+          "precision": 0.524,
+          "recall": 0.611,
+          "f1": 0.564,
+          "support": 18
+        }
+      }
+    }
+  }
+}
