@@ -14,7 +14,21 @@ from pathlib import Path
 
 MEMORY = 256 * 1024 * 1024
 OUTPUT_LIMIT = 1_000_000
-_NO_NET = ["unshare", "-rn"] if shutil.which("unshare") else []
+
+
+def _network_isolation():
+    """`unshare -rn` if it actually works here (CI runners often forbid user namespaces)."""
+    if not shutil.which("unshare"):
+        return []
+    try:
+        probe = subprocess.run(["unshare", "-rn", "true"], capture_output=True, timeout=5)
+    except (OSError, subprocess.TimeoutExpired):
+        return []
+    return ["unshare", "-rn"] if probe.returncode == 0 else []
+
+
+_NO_NET = _network_isolation()
+NETWORK_ISOLATED = bool(_NO_NET)
 
 
 def _limits(seconds):

@@ -235,16 +235,19 @@ SIZES = [16 * 2**k for k in range(18)]
 
 
 def timing(code, n):
+    """(status, seconds) of one run of `solve` on n random numbers."""
     status, out, _ = sandbox.run(DRIVER.format(code=code, n=n), "", seconds=3.0)
-    return float(out) if status == "ok" else None
+    return status, float(out) if status == "ok" else None
 
 
 def empirical_estimate(code):
     """Time `solve` on growing random inputs and map the log-log slope to a class."""
     points = []
     for n in SIZES:
-        t = timing(code, n)
-        if t is None:
+        status, t = timing(code, n)
+        if status == "runtime_error":
+            return "error"
+        if status == "time_limit":
             return "2^n" if points and points[-1][1] < 0.1 else (label((3, 0)) if points else "2^n")
         points.append((n, t))
         if t > 0.15:

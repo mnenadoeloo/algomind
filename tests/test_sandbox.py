@@ -1,3 +1,5 @@
+import pytest
+
 from algomind import sandbox
 
 
@@ -14,6 +16,7 @@ def test_crash_is_runtime_error():
     assert sandbox.run("1 / 0", "")[0] == "runtime_error"
 
 
+@pytest.mark.skipif(not sandbox.NETWORK_ISOLATED, reason="unshare -rn not permitted here")
 def test_no_network():
     code = "import socket\ns = socket.socket()\ns.settimeout(1)\ns.connect(('1.1.1.1', 80))"
     assert sandbox.run(code, "")[0] == "runtime_error"
