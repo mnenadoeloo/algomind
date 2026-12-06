@@ -1,0 +1,36 @@
+{
+  "fixed": {
+    "found_after_diagnostic": 0.527,
+    "found_after_practice": 0.6,
+    "weak_share": 0.307,
+    "in_zone": 0.153,
+    "mean_p": 0.888,
+    "weak_gain": 64.082,
+    "repeats": 0,
+    "leaks": 0,
+    "users": 300
+  },
+  "random": {
+    "found_after_diagnostic": 0.527,
+    "found_after_practice": 0.467,
+    "weak_share": 0.286,
+    "in_zone": 0.122,
+    "mean_p": 0.182,
+    "weak_gain": 45.759,
+    "repeats": 0,
+    "leaks": 0,
+    "users": 300
+  },
+  "weak_topic_zone": {
+    "found_after_diagnostic": 0.527,
+    "found_after_practice": 0.683,
+    "weak_share": 0.672,
+    "in_zone": 0.492,
+    "mean_p": 0.465,
+    "weak_gain": 119.851,
+    "repeats": 0,
+    "leaks": 0,
+    "users": 300
+  },
+  "pool_size": 735
+}

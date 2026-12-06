@@ -1,0 +1,18 @@
+{"id": "counter_all", "label": "n", "code": "from collections import Counter\n\n\ndef solve(a):\n    return len(Counter(a))\n"}
+{"id": "recursive_sum", "label": "n", "code": "import sys\n\nsys.setrecursionlimit(10**6)\n\n\ndef solve(a):\n    def f(i):\n        return 0 if i == len(a) else a[i] + f(i + 1)\n\n    return f(0)\n"}
+{"id": "memo_fib", "label": "n", "code": "from functools import lru_cache\n\n\ndef solve(a):\n    @lru_cache(None)\n    def f(i):\n        return 1 if i < 2 else f(i - 1) + f(i - 2)\n\n    return f(min(len(a), 400))\n"}
+{"id": "harmonic", "label": "n log n", "code": "def solve(a):\n    n, c = len(a), 0\n    for i in range(1, n):\n        j = i\n        while j < n:\n            c += 1\n            j += i\n    return c\n"}
+{"id": "sort_then_pairs", "label": "n log n", "code": "def solve(a):\n    b = sorted(a)\n    i, j, c = 0, len(b) - 1, 0\n    while i < j:\n        if b[i] + b[j] > 10**6:\n            j -= 1\n        else:\n            i += 1\n            c += 1\n    return c\n"}
+{"id": "euclid", "label": "log n", "code": "def solve(a):\n    x, y = a[0] + 10**9, a[1] + 1\n    while y:\n        x, y = y, x % y\n    return x\n"}
+{"id": "recursive_bsearch", "label": "log n", "code": "def solve(a):\n    t = a[0]\n\n    def f(lo, hi):\n        if lo >= hi:\n            return lo\n        mid = (lo + hi) // 2\n        return f(mid + 1, hi) if a[mid] < t else f(lo, mid)\n\n    return f(0, len(a))\n"}
+{"id": "index_math", "label": "1", "code": "def solve(a):\n    return (a[0] * 31 + a[len(a) // 2] * 17) % 1000\n"}
+{"id": "const_while", "label": "1", "code": "def solve(a):\n    i, s = 0, 0\n    while i < 5:\n        s += a[i]\n        i += 1\n    return s\n"}
+{"id": "combinations", "label": "n^2", "code": "from itertools import combinations\n\n\ndef solve(a):\n    return sum(1 for x, y in combinations(a, 2) if x == y)\n"}
+{"id": "triangle", "label": "n^2", "code": "def solve(a):\n    c = 0\n    for i in range(len(a)):\n        for j in range(i):\n            c += a[i] > a[j]\n    return c\n"}
+{"id": "hidden_remove", "label": "n^2", "code": "def solve(a):\n    b = a[:]\n    while b:\n        b.remove(b[0])\n    return 0\n"}
+{"id": "string_prefixes", "label": "n^2", "code": "def solve(a):\n    s = ''.join(map(str, a))\n    c = 0\n    for i in range(len(s)):\n        if s[:i] == s[i:2 * i]:\n            c += 1\n    return c\n"}
+{"id": "sliding_sum", "label": "n", "code": "def solve(a):\n    k, s, best = 10, sum(a[:10]), 0\n    for i in range(10, len(a)):\n        s += a[i] - a[i - k]\n        best = max(best, s)\n    return best\n"}
+{"id": "dedupe_dict", "label": "n", "code": "def solve(a):\n    return list(dict.fromkeys(a))[0]\n"}
+{"id": "triple_count", "label": "n^3", "code": "def solve(a):\n    n, c = len(a), 0\n    for i in range(n):\n        for j in range(i, n):\n            for k in range(j, n):\n                c += 1\n    return c\n"}
+{"id": "subset_sums", "label": "2^n", "code": "def solve(a):\n    sums = [0]\n    for x in a:\n        sums += [s + x for s in sums]\n    return len(sums)\n"}
+{"id": "cached_min", "label": "n^2", "code": "def solve(a):\n    n, best = len(a), 10**9\n    for i in range(n):\n        for j in range(n):\n            best = min(best, abs(a[i] - a[j]) + (i != j))\n    return best\n"}
