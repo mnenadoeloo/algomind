@@ -25,7 +25,7 @@ COLUMNS = [
 ]
 
 
-def fetch_train():
+def fetch_train(columns=COLUMNS):
     import fsspec
 
     fs = fsspec.filesystem("http")
@@ -36,7 +36,7 @@ def fetch_train():
             f"{REVISION}/data/train-{i:05d}-of-{SHARDS:05d}.parquet"
         )
         with fs.open(url, "rb", block_size=2**20) as source:
-            rows += pq.read_table(source, columns=COLUMNS).to_pylist()
+            rows += pq.read_table(source, columns=columns).to_pylist()
     return rows
 
 

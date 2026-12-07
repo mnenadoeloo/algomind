@@ -1,0 +1,12 @@
+services:
+  api:
+    environment:
+      LLM_BASE_URL: http://llm-stub:9000
+      LLM_MODEL: stub
+      LLM_API_KEY: none
+      LLM_EXTRA: "{}"
+  llm-stub:
+    image: python:3.12-slim
+    command: ["python", "/loadtest.py", "stub"]
+    volumes:
+      - ./loadtest/loadtest.py:/loadtest.py:ro
