@@ -7,6 +7,7 @@ accept code that is wrong (false "correct"), per defect type.
 import argparse
 import itertools
 import json
+import time
 from pathlib import Path
 
 from algomind import sandbox
@@ -31,7 +32,7 @@ def permutation_checker(stdin, expected, got):
         return False
     for n, line in zip(cases, lines, strict=True):
         p = [int(x) for x in line.split()]
-        if sorted(p) != list(range(1, n + 1)):
+        if len(p) != n or sorted(p) != list(range(1, n + 1)):
             return False
         for x, y in itertools.pairwise(p):
             if (x % y == 0 or y % x == 0) != (x < y):
@@ -62,12 +63,17 @@ CHECKERS = {
 
 
 def grade(task_id, stdin, expected, got):
-    return CHECKERS.get(task_id, same_tokens(False))(stdin, expected, got)
+    try:
+        return CHECKERS.get(task_id, same_tokens(False))(stdin, expected, got)
+    except ValueError:
+        return False
 
 
-def verdict(task_id, code, tests, seconds):
+def verdict(task_id, code, tests, seconds, deadline=float("inf")):
     """Run all tests; first failure decides. Returns a dict the caller can show or log."""
     for number, test in enumerate(tests, 1):
+        if time.monotonic() + seconds > deadline:
+            return {"verdict": "not_checked", "failed_test": None, "total": len(tests)}
         status, out, _ = sandbox.run(code, test["input"], seconds)
         if status != "ok":
             return {"verdict": status, "failed_test": number, "total": len(tests)}

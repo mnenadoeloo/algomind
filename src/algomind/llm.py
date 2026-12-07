@@ -11,7 +11,7 @@ import time
 import urllib.request
 
 
-def _post(body, attempts=3):
+def _post(body, attempts=3, timeout=120):
     """POST to /chat/completions; retries transient errors (429, 5xx, timeouts)."""
     body = {
         "model": os.environ["LLM_MODEL"],
@@ -28,7 +28,7 @@ def _post(body, attempts=3):
             },
         )
         try:
-            with urllib.request.urlopen(request, timeout=120) as response:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
                 return json.load(response)
         except OSError:
             if attempt == attempts - 1:
@@ -36,9 +36,13 @@ def _post(body, attempts=3):
             time.sleep(2**attempt)
 
 
-def chat(messages, max_tokens=1024, **params):
+def chat(messages, max_tokens=1024, attempts=3, timeout=120, **params):
     """Return (reply text, total tokens, finish reason). Temperature 0 for repeatable runs."""
-    data = _post({"messages": messages, "temperature": 0, "max_tokens": max_tokens, **params})
+    data = _post(
+        {"messages": messages, "temperature": 0, "max_tokens": max_tokens, **params},
+        attempts,
+        timeout,
+    )
     choice = data["choices"][0]
     return (
         choice["message"]["content"] or "",
