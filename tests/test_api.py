@@ -3,7 +3,7 @@ import time
 
 from fastapi.testclient import TestClient
 
-from algomind import api, hints, llm
+from algomind import api, hints, llm, sandbox
 
 client = TestClient(api.app)
 HINT = {"statement": "s", "editorial": "e", "level": 2, "topic": "dp"}
@@ -94,3 +94,12 @@ def test_impossible_log_and_long_history_are_rejected():
         request = {"tasks": tasks, "log": {"dp": counts}}
         assert client.post("/recommend", json=request).status_code == 422
     assert client.post("/hint", json={**HINT, "shown": ["x" * 1001]}).status_code == 422
+
+
+def test_analyze_is_off_without_network_isolation(monkeypatch):
+    monkeypatch.setattr(sandbox, "NETWORK_ISOLATED", False)
+    monkeypatch.delenv("ALLOW_UNISOLATED_SANDBOX", raising=False)
+    request = {"code": "print(1)", "tests": [{"input": "", "output": "1"}]}
+    assert client.post("/analyze", json=request).status_code == 503
+    monkeypatch.setenv("ALLOW_UNISOLATED_SANDBOX", "1")
+    assert client.post("/analyze", json=request).json()["verdict"] == "accepted"

@@ -20,7 +20,8 @@ CONCURRENCY = (1, 5, 10, 20, 50, 100)
 
 GENERATE, GUARD, REJECT = 1.1, 0.7, 0.3
 
-numbers = " ".join(str(random.Random(0).randrange(10**5)) for _ in range(10_000))
+rng = random.Random(0)
+numbers = " ".join(str(rng.randrange(10**5)) for _ in range(10_000))
 REQUESTS = {
     "hint": {"statement": "s" * 1000, "editorial": "e" * 1000, "topic": "dp"},
     "analyze": {

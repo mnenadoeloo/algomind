@@ -105,6 +105,8 @@ def hint(request: HintRequest, http: Request):
 
 @app.post("/analyze")
 def analyze(request: AnalyzeRequest, http: Request):
+    if not sandbox.NETWORK_ISOLATED and os.environ.get("ALLOW_UNISOLATED_SANDBOX") != "1":
+        raise HTTPException(503, "sandbox has no network isolation on this host")
     deadline = http.state.start + hints.DEADLINE
     if not SANDBOX_SLOTS.acquire(timeout=max(0, deadline - time.monotonic() - request.seconds)):
         raise HTTPException(503, "sandbox is busy, retry later")
