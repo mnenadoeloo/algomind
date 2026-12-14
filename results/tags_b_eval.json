@@ -1,0 +1,109 @@
+{
+  "tags_eval": {
+    "llm": {
+      "n": 1786,
+      "micro_f1": 0.455,
+      "macro_f1": 0.426,
+      "topics": {
+        "sortings": {
+          "precision": 0.304,
+          "recall": 0.723,
+          "f1": 0.428,
+          "support": 220
+        },
+        "two pointers": {
+          "precision": 0.207,
+          "recall": 0.485,
+          "f1": 0.291,
+          "support": 103
+        },
+        "graphs": {
+          "precision": 0.323,
+          "recall": 0.881,
+          "f1": 0.473,
+          "support": 177
+        },
+        "dp": {
+          "precision": 0.404,
+          "recall": 0.706,
+          "f1": 0.514,
+          "support": 394
+        }
+      }
+    },
+    "cost": {
+      "tokens": 577157,
+      "errors": 0,
+      "first_error": null,
+      "truncated": 0,
+      "truncated_reply_tail": null,
+      "llm_extra": "{\"reasoning\":{\"enabled\":false},\"provider\":{\"require_parameters\":true}}",
+      "latency_median_s": 0.55,
+      "latency_p95_s": 1.11
+    },
+    "prompt": "v1",
+    "editorial_input": false,
+    "with_editorial": {
+      "n": 1089,
+      "micro_f1": 0.49,
+      "macro_f1": 0.463,
+      "topics": {
+        "sortings": {
+          "precision": 0.341,
+          "recall": 0.741,
+          "f1": 0.467,
+          "support": 143
+        },
+        "two pointers": {
+          "precision": 0.25,
+          "recall": 0.481,
+          "f1": 0.329,
+          "support": 79
+        },
+        "graphs": {
+          "precision": 0.361,
+          "recall": 0.87,
+          "f1": 0.511,
+          "support": 123
+        },
+        "dp": {
+          "precision": 0.445,
+          "recall": 0.703,
+          "f1": 0.545,
+          "support": 279
+        }
+      }
+    },
+    "without_editorial": {
+      "n": 697,
+      "micro_f1": 0.39,
+      "macro_f1": 0.359,
+      "topics": {
+        "sortings": {
+          "precision": 0.25,
+          "recall": 0.688,
+          "f1": 0.367,
+          "support": 77
+        },
+        "two pointers": {
+          "precision": 0.135,
+          "recall": 0.5,
+          "f1": 0.212,
+          "support": 24
+        },
+        "graphs": {
+          "precision": 0.262,
+          "recall": 0.907,
+          "f1": 0.407,
+          "support": 54
+        },
+        "dp": {
+          "precision": 0.331,
+          "recall": 0.713,
+          "f1": 0.452,
+          "support": 115
+        }
+      }
+    }
+  }
+}

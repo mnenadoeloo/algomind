@@ -1,0 +1,46 @@
+{
+  "golden": {
+    "llm": {
+      "n": 100,
+      "micro_f1": 0.391,
+      "macro_f1": 0.347,
+      "topics": {
+        "sortings": {
+          "precision": 0.4,
+          "recall": 0.2,
+          "f1": 0.267,
+          "support": 10
+        },
+        "two pointers": {
+          "precision": 0.667,
+          "recall": 0.2,
+          "f1": 0.308,
+          "support": 10
+        },
+        "graphs": {
+          "precision": 0.429,
+          "recall": 0.214,
+          "f1": 0.286,
+          "support": 14
+        },
+        "dp": {
+          "precision": 0.769,
+          "recall": 0.4,
+          "f1": 0.526,
+          "support": 25
+        }
+      }
+    },
+    "cost": {
+      "tokens": 1141719,
+      "errors": 0,
+      "first_error": null,
+      "truncated": 56,
+      "truncated_reply_tail": "",
+      "llm_extra": "{\"reasoning\":{\"effort\":\"low\"},\"provider\":{\"require_parameters\":true}}",
+      "latency_median_s": 64.42,
+      "latency_p95_s": 120.46
+    },
+    "prompt": "v1"
+  }
+}

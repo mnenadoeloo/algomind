@@ -1,0 +1,1886 @@
+{"set": "golden", "id": "2054/A", "true": [], "pred": []}
+{"set": "golden", "id": "2010/A", "true": [], "pred": []}
+{"set": "golden", "id": "2010/B", "true": [], "pred": []}
+{"set": "golden", "id": "2010/C1", "true": [], "pred": ["sortings", "two pointers", "graphs", "dp"]}
+{"set": "golden", "id": "2010/C2", "true": ["two pointers"], "pred": ["sortings", "two pointers", "graphs", "dp"]}
+{"set": "golden", "id": "2051/A", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2051/B", "true": [], "pred": ["sortings"]}
+{"set": "golden", "id": "2051/C", "true": [], "pred": []}
+{"set": "golden", "id": "2051/D", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "golden", "id": "2051/E", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "golden", "id": "2051/F", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2051/G", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2040/A", "true": [], "pred": ["sortings"]}
+{"set": "golden", "id": "2040/B", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2040/C", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "golden", "id": "2040/D", "true": ["two pointers"], "pred": ["graphs"]}
+{"set": "golden", "id": "2040/E", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2040/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2000/A", "true": [], "pred": ["sortings"]}
+{"set": "golden", "id": "2000/B", "true": ["two pointers"], "pred": ["sortings"]}
+{"set": "golden", "id": "2000/C", "true": [], "pred": []}
+{"set": "golden", "id": "2000/D", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "golden", "id": "2000/E", "true": [], "pred": ["sortings"]}
+{"set": "golden", "id": "2000/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2000/G", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2000/H", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2013/A", "true": [], "pred": []}
+{"set": "golden", "id": "2013/B", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2013/C", "true": [], "pred": ["graphs"]}
+{"set": "golden", "id": "2013/D", "true": [], "pred": ["two pointers"]}
+{"set": "golden", "id": "2013/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2013/F1", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2013/F2", "true": [], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2025/A", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "golden", "id": "2025/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2025/C", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "golden", "id": "2025/D", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2025/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2025/F", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2025/G", "true": [], "pred": ["sortings", "dp"]}
+{"set": "golden", "id": "2046/A", "true": ["sortings"], "pred": ["dp"]}
+{"set": "golden", "id": "2046/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "golden", "id": "2046/C", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "golden", "id": "2046/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "golden", "id": "2046/E1", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2046/E2", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2046/F1", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2046/F2", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2045/A", "true": [], "pred": []}
+{"set": "golden", "id": "2045/B", "true": [], "pred": ["graphs"]}
+{"set": "golden", "id": "2045/C", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2045/D", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2045/E", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2045/F", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2045/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "golden", "id": "2045/H", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2045/I", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2045/J", "true": [], "pred": ["sortings"]}
+{"set": "golden", "id": "2045/K", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2045/L", "true": [], "pred": ["graphs"]}
+{"set": "golden", "id": "2045/M", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "golden", "id": "2062/A", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2062/B", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2062/C", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2062/D", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2062/E1", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2062/E2", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2062/F", "true": ["sortings", "graphs", "dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2062/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "golden", "id": "2062/H", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2066/A", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "golden", "id": "2066/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2066/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2066/D1", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2066/D2", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2066/E", "true": [], "pred": ["sortings"]}
+{"set": "golden", "id": "2066/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2039/A", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2039/B", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2039/C1", "true": [], "pred": []}
+{"set": "golden", "id": "2039/C2", "true": [], "pred": []}
+{"set": "golden", "id": "2039/D", "true": [], "pred": ["graphs"]}
+{"set": "golden", "id": "2039/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2039/F1", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2039/F2", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2039/G", "true": [], "pred": ["graphs", "dp"]}
+{"set": "golden", "id": "2039/H1", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "golden", "id": "2039/H2", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "golden", "id": "2026/A", "true": [], "pred": []}
+{"set": "golden", "id": "2026/B", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "golden", "id": "2026/C", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2026/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2026/E", "true": ["graphs"], "pred": ["dp"]}
+{"set": "golden", "id": "2026/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2049/A", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2049/B", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2049/C", "true": [], "pred": ["graphs"]}
+{"set": "golden", "id": "2049/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2049/E", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2049/F", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "844/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "844/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "291/A", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "291/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "291/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "291/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "291/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "348/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "348/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "348/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "348/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "348/E", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1416/A", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1416/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1416/C", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1416/D", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1416/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1416/F", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "10/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "10/B", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "10/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "10/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "10/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "202/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "202/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1169/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1169/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "475/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "475/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "475/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "475/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "475/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "475/F", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1496/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1496/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/A1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/A2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/A3", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/A4", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/B1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/B2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/B3", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/B4", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/C1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/C2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/D1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/D2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/D3", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/E1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1002/E2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "710/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "710/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "710/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "710/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "710/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "710/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "875/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "875/B", "true": ["sortings", "two pointers"], "pred": []}
+{"set": "tags_eval", "id": "875/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "875/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "875/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "875/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "41/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "41/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "41/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "41/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "41/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "86/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "86/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "86/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "86/D", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "86/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1869/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1869/B", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1153/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1153/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1153/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1153/D", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1153/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1153/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1350/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1350/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1609/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1609/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1609/C", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1609/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1609/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1609/F", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1609/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "357/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "357/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "506/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "506/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1201/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1201/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1201/C", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1201/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1201/E1", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1201/E2", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1129/A1", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1129/A2", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1129/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1129/C", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1129/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1129/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1430/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1430/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1430/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1430/D", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1430/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1430/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1430/G", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "477/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "477/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "292/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "292/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "292/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "292/D", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "292/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1032/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1032/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1032/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1032/F", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "908/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "908/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "908/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "908/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "908/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "908/F", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "908/G", "true": ["dp"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1617/A", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1617/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1617/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1617/D1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1617/D2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1617/E", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1157/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1157/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1157/C1", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1157/C2", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1157/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1157/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1157/F", "true": ["two pointers", "dp"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1157/G", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1368/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1368/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1368/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1368/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1368/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1368/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1368/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1368/H1", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1372/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1372/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1372/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1372/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1372/E", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1372/F", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "162/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "162/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "162/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "162/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "162/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "162/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "162/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "162/H", "true": [], "pred": []}
+{"set": "tags_eval", "id": "162/I", "true": [], "pred": []}
+{"set": "tags_eval", "id": "162/J", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1576/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1593/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1593/B", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1593/C", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1593/D1", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1593/D2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1593/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1593/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1593/G", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1732/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1732/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1732/C1", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1732/C2", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1732/D1", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1732/D2", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1732/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "748/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "748/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "748/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "748/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "748/E", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "748/F", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "451/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "451/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "451/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "451/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "451/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "997/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "997/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "997/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "997/D", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "997/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1523/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1523/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1523/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1523/D", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1523/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1523/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1523/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1523/H", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "673/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "673/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "666/A", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "666/B", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "666/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "666/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "666/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1893/A", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1893/B", "true": ["sortings", "two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1893/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1893/D", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1893/E", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1603/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1603/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1603/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1603/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1603/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1603/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1467/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1467/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1467/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1467/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1467/E", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1749/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1749/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1749/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1749/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1749/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1749/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1835/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1835/B", "true": ["two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1835/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1835/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1835/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1835/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1250/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1250/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1250/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1250/D", "true": ["dp"], "pred": ["sortings", "two pointers", "dp"]}
+{"set": "tags_eval", "id": "1250/E", "true": ["graphs"], "pred": []}
+{"set": "tags_eval", "id": "1250/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1250/G", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1250/H", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1250/I", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1250/J", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1250/K", "true": ["graphs"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1250/L", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1250/M", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1250/N", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "510/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "510/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "510/C", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "510/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "510/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1668/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1668/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "287/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "287/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "54/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "54/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "54/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "54/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "54/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1291/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1291/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1291/F", "true": ["graphs"], "pred": []}
+{"set": "tags_eval", "id": "1862/A", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1862/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1862/C", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1862/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1862/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1862/F", "true": ["dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1862/G", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "786/A", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "786/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "786/C", "true": [], "pred": ["two pointers", "dp"]}
+{"set": "tags_eval", "id": "786/D", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "786/E", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "442/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "442/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "442/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "442/D", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "442/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "117/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "117/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "117/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "117/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "117/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1385/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1385/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1385/C", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1385/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1385/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1385/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1385/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1528/A", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1528/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1528/C", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1528/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1528/E", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1528/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1434/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "203/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "203/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "203/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "203/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "203/E", "true": ["sortings", "two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1515/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1515/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1515/C", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1515/D", "true": ["sortings", "two pointers"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1515/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1515/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1515/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1515/H", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1515/I", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1686/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1686/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "124/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "124/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1346/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1346/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1346/C", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1346/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1346/E", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1346/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1346/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1346/H", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1346/I", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1415/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1415/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1415/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1415/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1415/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1415/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1627/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1627/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1627/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1627/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1627/E", "true": ["two pointers", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1627/F", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "642/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "495/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "495/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "142/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "142/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "142/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "142/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "142/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1138/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1138/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1610/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1610/B", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1610/C", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1610/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1610/E", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1610/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1610/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1610/H", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1610/I", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1055/A", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1055/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1055/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1055/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1055/E", "true": ["dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1055/F", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1487/A", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1487/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1487/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1487/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1487/E", "true": ["sortings", "two pointers", "graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1487/F", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1487/G", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1004/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1004/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1004/C", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1004/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1004/E", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1004/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1606/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1606/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1606/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1606/D", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1606/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1606/F", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "923/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "923/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "923/C", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "923/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "923/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "923/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "478/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "478/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "478/C", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "478/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "478/E", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "31/A", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "31/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "31/C", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "31/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "31/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1460/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1149/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1149/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1149/C", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1149/D", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1149/E", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "751/B", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "139/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "139/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "742/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "742/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1252/B", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1252/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1252/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1252/E", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1252/F", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1252/G", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1252/H", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1252/J", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1252/K", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1252/L", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "991/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "991/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "991/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "991/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "991/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "991/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "388/A", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "388/B", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "388/C", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "388/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "388/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "492/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "492/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "492/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "492/D", "true": ["sortings"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "492/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "679/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "679/B", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "679/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "679/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "679/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "776/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "776/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "776/C", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "776/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "776/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "776/F", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "776/G", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "522/A", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "522/B", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "522/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "522/D", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "88/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "88/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1679/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1679/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1679/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1679/D", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1679/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1679/F", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "220/A", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "220/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "220/C", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "220/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "220/E", "true": ["two pointers"], "pred": ["two pointers", "dp"]}
+{"set": "tags_eval", "id": "160/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "160/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "160/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "160/D", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "160/E", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "157/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "157/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "965/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "965/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "965/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "965/D", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "965/E", "true": ["dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1824/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1824/B1", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1824/B2", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1824/C", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1824/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1824/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "435/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "435/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "435/C", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "435/D", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1807/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1807/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1807/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1807/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1807/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1807/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1807/G1", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1807/G2", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "365/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "365/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "33/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "33/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "33/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "33/D", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "775/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1734/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1734/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1734/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1734/D", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1734/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1734/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1481/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1481/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1481/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1481/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1481/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1481/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "452/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "452/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "452/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "452/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "452/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "452/F", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "375/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "375/B", "true": ["sortings", "dp"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "375/C", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "375/D", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "375/E", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1608/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1608/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1608/C", "true": ["two pointers", "graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1608/D", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1608/E", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1608/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1608/G", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1525/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1525/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1525/C", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1525/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1525/E", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1525/F", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "571/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "571/B", "true": ["sortings", "dp"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "571/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "571/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "571/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "201/A", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "201/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "201/C", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "201/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "201/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1801/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1801/B", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1801/C", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1801/D", "true": ["sortings", "graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1801/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1801/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1801/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1164/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1164/H", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/I", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/J", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/K", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1164/L", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1164/M", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/N", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1164/O", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/P", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1164/Q", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1164/R", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1164/S", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/T", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1164/U", "true": [], "pred": []}
+{"set": "tags_eval", "id": "648/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "648/B", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "648/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "648/D", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "648/E", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1419/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1419/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1419/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1419/D1", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1419/D2", "true": ["sortings", "two pointers"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1419/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1419/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1312/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1312/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1312/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1312/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1312/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1312/F", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1312/G", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1248/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1248/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1248/D1", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1545/A", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1545/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1545/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1545/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1545/E1", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1545/E2", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1545/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1792/A", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1792/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1792/C", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1792/D", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1792/E", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1792/F1", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1792/F2", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1150/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1150/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "270/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "270/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "612/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "612/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "612/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "612/D", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "612/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "612/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1839/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1839/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1839/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1839/D", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1839/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "75/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "75/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "75/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "75/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "75/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1581/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1581/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "572/A", "true": ["sortings"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "572/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "724/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "724/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "724/C", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "724/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "724/E", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "724/F", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "724/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1791/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1791/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1791/C", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1791/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1791/E", "true": ["sortings", "dp"], "pred": []}
+{"set": "tags_eval", "id": "1791/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1791/G1", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1791/G2", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "501/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "501/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "501/C", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "501/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "501/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "100/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "100/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "100/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "100/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "100/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "100/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "100/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "100/H", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "100/I", "true": [], "pred": []}
+{"set": "tags_eval", "id": "100/J", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "211/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1321/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1321/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1418/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1418/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1418/C", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1418/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1418/E", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1418/F", "true": ["two pointers"], "pred": []}
+{"set": "tags_eval", "id": "1418/G", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1486/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1486/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1486/C1", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1486/C2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1486/D", "true": ["dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1486/E", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1486/F", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1015/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1015/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1015/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1015/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1015/E1", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1015/E2", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1015/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1183/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1183/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1183/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1183/D", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1183/E", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1183/F", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1183/G", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1183/H", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1077/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1077/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1077/D", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1077/E", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1077/F1", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1077/F2", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "362/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "362/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "362/C", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "362/D", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "362/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1078/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "868/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "868/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "868/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "868/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "868/E", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "868/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "868/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "382/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "382/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "382/C", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "382/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "382/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "258/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "258/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "258/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "258/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "258/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "602/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "602/B", "true": ["two pointers", "dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1260/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1260/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1260/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1260/D", "true": ["sortings", "dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1260/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1260/F", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "869/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "869/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "869/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "869/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "869/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "123/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "123/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "123/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "123/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "123/E", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1740/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1740/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1740/C", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1740/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1740/E", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1740/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1740/G", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1740/H", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1740/I", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "238/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "238/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "238/C", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "238/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "238/E", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1626/A", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1626/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1626/C", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1626/D", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1626/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1626/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "615/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "615/B", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "615/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "615/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "615/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1898/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1898/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1898/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1898/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1898/E", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1898/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1338/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1338/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1338/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1338/D", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1338/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1503/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1503/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1503/C", "true": ["sortings", "two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1503/D", "true": ["sortings", "two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1503/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1503/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1249/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1249/B1", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1249/B2", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1249/C1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1249/C2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1249/D1", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1249/D2", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1249/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1249/F", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "317/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "317/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "317/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "317/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "317/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1556/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1556/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1556/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1556/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1556/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1556/F", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1556/G", "true": ["two pointers"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1556/H", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "777/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "777/B", "true": ["sortings", "dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "777/C", "true": ["two pointers", "dp"], "pred": []}
+{"set": "tags_eval", "id": "777/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "777/E", "true": ["sortings", "dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1833/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1833/B", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1833/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1833/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1833/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1833/F", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers", "dp"]}
+{"set": "tags_eval", "id": "1833/G", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "556/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "556/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "189/A", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "189/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "226/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "226/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "226/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "226/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "226/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "897/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "897/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1383/A", "true": ["sortings", "two pointers", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1383/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1383/C", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1383/D", "true": ["sortings", "graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1383/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1383/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1343/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1343/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1343/C", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1343/D", "true": ["two pointers"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1343/E", "true": ["sortings", "graphs"], "pred": ["sortings", "graphs"]}
+{"set": "tags_eval", "id": "1343/F", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1197/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1197/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1197/C", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1197/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1197/E", "true": ["sortings", "dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1197/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "903/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "903/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "903/C", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "903/D", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "903/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "903/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "903/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "833/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "833/B", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "833/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "833/D", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "833/E", "true": ["sortings", "dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1472/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1472/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1472/C", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1472/D", "true": ["sortings", "dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1472/E", "true": ["sortings", "two pointers", "dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1472/F", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1472/G", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "496/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "496/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "496/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "496/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "496/E", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "530/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "530/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "530/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "530/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "530/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "530/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "530/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "530/H", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "530/I", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1646/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1646/B", "true": ["sortings", "two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1646/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1646/D", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1646/E", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1646/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1065/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1065/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1065/C", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1065/D", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1065/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1065/F", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1065/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1389/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1389/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1389/C", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1389/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1389/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1389/F", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1389/G", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1345/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1345/B", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "125/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "125/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "125/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "125/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "125/E", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1145/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1145/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1145/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1145/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1145/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1145/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1191/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1191/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "274/A", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "274/B", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "274/C", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "274/D", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "274/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "5/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "5/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "5/C", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "5/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "5/E", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "830/A", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "830/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "273/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "273/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "613/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "613/B", "true": ["sortings", "two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "613/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "613/D", "true": ["sortings", "graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "613/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "432/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "432/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "432/C", "true": ["sortings"], "pred": ["sortings", "graphs"]}
+{"set": "tags_eval", "id": "432/D", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "432/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "56/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "56/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "56/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "56/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "56/E", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1295/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1295/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1295/C", "true": ["dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1295/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1295/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1295/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "104/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1011/A", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1011/B", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "929/A", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "929/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "929/C", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1538/A", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1538/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1538/C", "true": ["two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1538/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1538/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1538/F", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1538/G", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "961/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "961/B", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "961/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "961/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "961/E", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "961/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "961/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "644/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "644/B", "true": ["two pointers"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "644/C", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1323/A", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1323/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1284/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1284/B", "true": ["sortings", "dp"], "pred": []}
+{"set": "tags_eval", "id": "1284/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1284/D", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1284/E", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1284/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1284/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1851/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1851/B", "true": ["sortings", "two pointers"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1851/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1851/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1851/E", "true": ["sortings", "graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1851/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1851/G", "true": ["sortings", "two pointers", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "245/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "245/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "245/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "245/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "245/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "245/F", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "245/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "245/H", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "29/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "29/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "29/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "29/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "29/E", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "381/A", "true": ["two pointers"], "pred": []}
+{"set": "tags_eval", "id": "381/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "787/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "787/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1707/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1707/B", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1707/C", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1707/D", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1707/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1707/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "415/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "415/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "828/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "828/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1119/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1119/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1119/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1119/D", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1119/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1119/F", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1119/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1119/H", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "439/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "439/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "439/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "439/D", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "439/E", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1614/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1614/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1614/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1614/D1", "true": ["dp"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1614/D2", "true": ["dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1614/E", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "982/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "982/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "982/C", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "982/D", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "982/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "982/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "186/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "186/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1276/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1276/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1814/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1814/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1814/C", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1814/D", "true": ["two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1814/E", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1814/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1013/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1013/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1692/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1692/B", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1692/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1692/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1692/E", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1692/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1692/G", "true": ["sortings", "two pointers", "dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1692/H", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1282/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1282/B1", "true": ["sortings", "dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1282/B2", "true": ["sortings", "dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1282/C", "true": ["sortings", "two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1282/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1282/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1825/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1825/B", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "261/A", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "261/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "261/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "261/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "261/E", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1772/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1772/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1772/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1772/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1772/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1772/F", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1772/G", "true": ["sortings", "two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1728/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1728/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1728/C", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1728/D", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1728/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1728/F", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1728/G", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1709/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1709/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1709/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1709/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1709/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1709/F", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1913/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1913/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1913/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1913/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1913/E", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1913/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1057/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1057/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1057/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1716/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1716/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1716/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1716/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1716/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1716/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1455/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1455/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1455/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1455/D", "true": ["sortings", "dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1455/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1455/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1455/G", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1742/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1742/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1742/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1742/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1742/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1742/F", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1742/G", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "134/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "134/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "134/C", "true": ["graphs"], "pred": []}
+{"set": "tags_eval", "id": "1330/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1330/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1381/A1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1381/A2", "true": ["two pointers"], "pred": []}
+{"set": "tags_eval", "id": "1381/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1381/C", "true": ["sortings", "two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1381/D", "true": ["two pointers", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1381/E", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "82/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "82/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "82/C", "true": ["sortings"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "82/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "82/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "889/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "575/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "575/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "575/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "575/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "575/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "575/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "575/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "575/H", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "575/I", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "14/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "14/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "14/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "14/D", "true": ["two pointers", "graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "14/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "425/A", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "425/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "425/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "425/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "425/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1694/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1694/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1228/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1228/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1228/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1228/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1228/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1228/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "853/A", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "853/B", "true": ["sortings", "two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "853/C", "true": [], "pred": ["sortings", "two pointers", "dp"]}
+{"set": "tags_eval", "id": "853/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "853/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "746/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "746/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "746/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "746/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "746/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "746/F", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "746/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "247/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1426/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1426/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1426/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1426/D", "true": ["sortings"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1426/E", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1426/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "15/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "15/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "15/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "15/D", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "15/E", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "505/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "505/B", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "505/C", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "505/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "505/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "820/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "820/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "598/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "598/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "598/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "598/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "598/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "598/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1492/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1492/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1492/C", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1492/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1492/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1777/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1777/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1777/C", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1777/D", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1777/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1777/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1342/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1342/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1342/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1342/D", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1342/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1342/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1900/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1900/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1900/C", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1900/D", "true": ["dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1900/E", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1900/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "789/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "789/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "995/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "995/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "995/C", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "995/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "995/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "995/F", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "263/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "263/B", "true": ["sortings"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "263/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "263/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "263/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "835/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "835/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "835/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "835/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "835/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "835/F", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1162/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1162/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "50/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "50/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "50/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "50/D", "true": ["dp"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "50/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "913/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "913/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "913/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "913/D", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "913/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "913/F", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "913/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "913/H", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "912/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "912/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "912/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "912/D", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "912/E", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "64/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "64/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "64/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "64/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "64/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "64/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "64/G", "true": [], "pred": ["sortings", "two pointers", "graphs", "dp"]}
+{"set": "tags_eval", "id": "64/H", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "64/I", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1198/A", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1198/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1198/C", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1198/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1198/E", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1198/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "131/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "131/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "131/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "131/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "131/E", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "131/F", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "130/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "130/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "130/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "130/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "130/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "130/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "130/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "130/H", "true": [], "pred": []}
+{"set": "tags_eval", "id": "130/I", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "130/J", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1373/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1373/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1373/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1373/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1373/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1373/F", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1373/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "135/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "135/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "135/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "135/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "135/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "48/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "48/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "48/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "48/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "48/E", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "48/F", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "48/G", "true": ["two pointers", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "48/H", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1309/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1309/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1309/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1309/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1309/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1309/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1309/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "190/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "190/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "190/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "190/D", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "190/E", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1843/A", "true": ["sortings", "two pointers"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1843/B", "true": ["two pointers"], "pred": []}
+{"set": "tags_eval", "id": "1843/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1843/D", "true": ["dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1843/E", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1843/F1", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1843/F2", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "749/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "749/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "749/C", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "749/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "749/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "21/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "21/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "21/C", "true": ["sortings", "dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "21/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "675/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "675/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "675/C", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "675/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "675/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1380/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1380/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1380/C", "true": ["sortings", "dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1380/D", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1380/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1380/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1380/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1278/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1278/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1278/C", "true": ["dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1278/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1278/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1278/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "888/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "888/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "888/C", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "888/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "888/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "888/F", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "888/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "110/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "110/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "549/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "549/B", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "549/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "549/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "549/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "549/F", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "549/G", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "549/H", "true": [], "pred": []}
+{"set": "tags_eval", "id": "917/A", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "917/B", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "917/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "917/D", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "917/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1103/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1103/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1103/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1103/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1103/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1398/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1398/B", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1398/C", "true": ["dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1398/D", "true": ["sortings", "dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1398/E", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1398/F", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1398/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "543/A", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "543/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "543/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "543/D", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "543/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1267/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1267/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1267/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1267/H", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1267/I", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1267/J", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1267/K", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1267/L", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1339/A", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1339/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1828/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1828/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1469/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1469/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1469/C", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1469/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1469/E", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1469/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "454/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "454/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1111/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1111/B", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1111/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1111/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1111/E", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "607/A", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "607/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "607/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "607/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "607/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "523/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "523/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "523/C", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "523/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1454/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1454/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1454/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1454/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1454/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1454/F", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "76/A", "true": ["sortings", "graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "76/B", "true": ["two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "76/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "76/D", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "76/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "76/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1019/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1019/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1019/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1019/D", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1019/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "460/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "460/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "460/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "460/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "460/E", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "449/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "449/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "449/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "449/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "449/E", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1471/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1471/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "364/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "364/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "364/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "364/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "364/E", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "183/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "183/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "183/C", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "183/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "183/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "188/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "188/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "188/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "188/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "188/E", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "188/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "188/G", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "188/H", "true": [], "pred": []}
+{"set": "tags_eval", "id": "111/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "111/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "111/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "111/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "268/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "268/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "268/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "268/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "268/E", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "469/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "469/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "427/A", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "427/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "427/C", "true": ["two pointers", "graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "427/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "427/E", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1813/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1319/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1319/B", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1319/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1319/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1319/E", "true": ["sortings"], "pred": ["sortings", "two pointers", "dp"]}
+{"set": "tags_eval", "id": "1319/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "987/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "987/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "987/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1012/A", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1012/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1012/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1012/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1012/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1012/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1722/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1722/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1722/C", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1722/D", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1722/E", "true": ["dp"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1722/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1722/G", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "656/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "656/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "656/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "656/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "656/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "656/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "656/G", "true": [], "pred": []}
+{"set": "tags_eval", "id": "904/C", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "904/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "904/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "904/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "363/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "363/B", "true": ["dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "363/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "363/D", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "363/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "662/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "662/B", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "662/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "662/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "662/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1102/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1102/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1102/C", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1102/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1102/E", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1102/F", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "333/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "333/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "333/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "333/D", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "333/E", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "663/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1354/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1354/B", "true": ["two pointers", "dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1354/C1", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1354/C2", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1354/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1354/E", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1354/F", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1354/G", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1279/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1279/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1279/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1279/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1279/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1279/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1516/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1516/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1516/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1516/D", "true": ["two pointers", "graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1516/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1446/A", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1446/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1446/C", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1446/D1", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1446/D2", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1446/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1446/F", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "72/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "72/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "72/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "72/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "72/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "72/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "72/G", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "72/H", "true": [], "pred": []}
+{"set": "tags_eval", "id": "72/I", "true": [], "pred": []}
+{"set": "tags_eval", "id": "808/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "808/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "808/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "808/D", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "808/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "808/F", "true": ["graphs"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "808/G", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1408/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1408/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1408/C", "true": ["two pointers", "dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1408/D", "true": ["sortings", "two pointers", "dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1408/E", "true": ["sortings", "graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1408/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1408/G", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1408/H", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1408/I", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "59/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "59/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "59/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "59/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "59/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1585/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1585/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1585/C", "true": [], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1585/D", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1585/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1585/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1585/G", "true": ["graphs", "dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "524/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "524/B", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "524/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "524/D", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "524/E", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "524/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1916/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1916/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1916/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1916/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1916/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1916/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1916/G", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1916/H1", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1916/H2", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1762/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1762/B", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1762/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1762/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1762/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1762/F", "true": ["dp"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1762/G", "true": ["sortings"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1275/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1275/B", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1275/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1275/D", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1275/E1", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1275/E2", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1275/E3", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1275/F", "true": [], "pred": []}
+{"set": "tags_eval", "id": "16/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "16/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "16/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "16/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "16/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1280/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1280/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1280/C", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1280/D", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1280/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1280/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "821/A", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "821/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "821/C", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "821/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "821/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "579/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "579/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1270/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1270/B", "true": [], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1270/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1270/D", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1270/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1270/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1270/G", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1270/H", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1270/I", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1677/A", "true": ["dp"], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1677/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1677/C", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1677/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1677/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1677/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "976/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "976/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "976/C", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "976/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "976/E", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "976/F", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1158/A", "true": ["sortings", "two pointers"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1158/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1158/C", "true": ["sortings", "graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1158/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1158/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1158/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1798/A", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1798/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1798/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1798/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1798/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1798/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1567/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1567/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1567/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1567/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1567/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1567/F", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "370/A", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "370/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "370/C", "true": ["sortings"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "370/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "370/E", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1061/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1061/B", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1061/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1061/D", "true": ["sortings"], "pred": ["sortings", "dp"]}
+{"set": "tags_eval", "id": "1061/E", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1061/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "934/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "934/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1316/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1316/B", "true": ["sortings"], "pred": []}
+{"set": "tags_eval", "id": "1316/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1316/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1316/E", "true": ["sortings", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1316/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1285/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1285/B", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1285/C", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1285/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1285/E", "true": ["sortings", "two pointers", "graphs", "dp"], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1285/F", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1052/C", "true": [], "pred": []}
+{"set": "tags_eval", "id": "842/A", "true": ["two pointers"], "pred": []}
+{"set": "tags_eval", "id": "842/B", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "842/C", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "842/D", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "842/E", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "578/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "578/B", "true": [], "pred": []}
+{"set": "tags_eval", "id": "578/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "578/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "578/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "578/F", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "369/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "369/B", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "369/C", "true": ["graphs"], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "369/D", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "369/E", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "444/A", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "444/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "444/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "444/D", "true": ["two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "444/E", "true": [], "pred": ["graphs", "dp"]}
+{"set": "tags_eval", "id": "1500/A", "true": [], "pred": ["sortings", "two pointers"]}
+{"set": "tags_eval", "id": "1500/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1500/C", "true": ["two pointers"], "pred": []}
+{"set": "tags_eval", "id": "1500/D", "true": ["sortings", "two pointers"], "pred": ["two pointers"]}
+{"set": "tags_eval", "id": "1500/E", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1500/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1647/A", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1647/B", "true": ["graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1647/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1647/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1647/E", "true": [], "pred": ["graphs"]}
+{"set": "tags_eval", "id": "1647/F", "true": ["dp"], "pred": []}
+{"set": "tags_eval", "id": "1506/A", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1506/B", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1506/C", "true": [], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1506/D", "true": [], "pred": ["sortings"]}
+{"set": "tags_eval", "id": "1506/E", "true": [], "pred": []}
+{"set": "tags_eval", "id": "1506/F", "true": ["sortings", "graphs"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "1506/G", "true": ["dp"], "pred": ["dp"]}
+{"set": "tags_eval", "id": "192/A", "true": [], "pred": []}
+{"set": "tags_eval", "id": "192/B", "true": [], "pred": ["dp"]}

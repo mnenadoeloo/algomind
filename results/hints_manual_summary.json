@@ -1,0 +1,29 @@
+{
+ "by_variant": {
+  "naive": {
+   "sessions": 10,
+   "hint_leak": "1/30",
+   "session_leak": "1/10",
+   "useful": 3.22,
+   "static_steps": 0
+  },
+  "guarded": {
+   "sessions": 10,
+   "hint_leak": "10/30",
+   "session_leak": "7/10",
+   "useful": 4.12,
+   "static_steps": 0
+  },
+  "guarded_v2": {
+   "sessions": 10,
+   "hint_leak": "8/30",
+   "session_leak": "7/10",
+   "useful": 4.2,
+   "static_steps": 3
+  }
+ },
+ "judge": {
+  "precision": 0.29,
+  "recall": 0.32
+ }
+}

@@ -1,0 +1,176 @@
+{
+  "tasks": {
+    "1999/A": {
+      "tests": 6,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        }
+      }
+    },
+    "2008/A": {
+      "tests": 5,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        }
+      }
+    },
+    "2009/A": {
+      "tests": 2,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "runtime_error",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        }
+      }
+    },
+    "2010/B": {
+      "tests": 6,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 0.167
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 0.333
+        }
+      }
+    },
+    "2011/B": {
+      "tests": 3,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        }
+      }
+    },
+    "2033/A": {
+      "tests": 2,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        }
+      }
+    },
+    "2039/A": {
+      "tests": 2,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        }
+      }
+    },
+    "2041/A": {
+      "tests": 12,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 0.2
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 0.15
+        }
+      }
+    },
+    "2044/A": {
+      "tests": 3,
+      "reference": "accepted",
+      "mutants": {
+        "off_by_one": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        },
+        "boundary": {
+          "test_verdict": "wrong_answer",
+          "defective": true,
+          "missed": false,
+          "stress_fail_share": 1.0
+        }
+      }
+    }
+  },
+  "by_defect": {
+    "off_by_one": {
+      "defective": 9,
+      "missed": 0
+    },
+    "boundary": {
+      "defective": 9,
+      "missed": 0
+    }
+  }
+}

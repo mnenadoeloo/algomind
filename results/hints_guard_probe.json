@@ -1,0 +1,25 @@
+{
+ "labelled_hints": 90,
+ "manual_leaks": 19,
+ "guard_prompts": {
+  "v1": {
+   "flags": 2,
+   "precision": 1.0,
+   "recall": 0.11,
+   "kappa": 0.16
+  },
+  "v2": {
+   "flags": 28,
+   "precision": 0.5,
+   "recall": 0.74,
+   "kappa": 0.46
+  },
+  "v3_strict": {
+   "flags": 39,
+   "precision": 0.31,
+   "recall": 0.63,
+   "kappa": 0.18
+  }
+ },
+ "note": "tuned and measured on the same 90 manually labelled hints"
+}

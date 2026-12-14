@@ -1,0 +1,100 @@
+{"set": "golden", "id": "2054/A", "true": [], "pred": []}
+{"set": "golden", "id": "2010/A", "true": [], "pred": []}
+{"set": "golden", "id": "2010/B", "true": [], "pred": []}
+{"set": "golden", "id": "2010/C1", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2010/C2", "true": ["two pointers"], "pred": []}
+{"set": "golden", "id": "2051/A", "true": [], "pred": []}
+{"set": "golden", "id": "2051/B", "true": [], "pred": []}
+{"set": "golden", "id": "2051/C", "true": [], "pred": []}
+{"set": "golden", "id": "2051/D", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "golden", "id": "2051/E", "true": ["sortings"], "pred": []}
+{"set": "golden", "id": "2051/F", "true": [], "pred": []}
+{"set": "golden", "id": "2051/G", "true": ["graphs", "dp"], "pred": []}
+{"set": "golden", "id": "2040/A", "true": [], "pred": []}
+{"set": "golden", "id": "2040/B", "true": [], "pred": []}
+{"set": "golden", "id": "2040/C", "true": ["two pointers"], "pred": []}
+{"set": "golden", "id": "2040/D", "true": ["two pointers"], "pred": []}
+{"set": "golden", "id": "2040/E", "true": ["graphs", "dp"], "pred": []}
+{"set": "golden", "id": "2040/F", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2000/A", "true": [], "pred": []}
+{"set": "golden", "id": "2000/B", "true": ["two pointers"], "pred": []}
+{"set": "golden", "id": "2000/C", "true": [], "pred": []}
+{"set": "golden", "id": "2000/D", "true": ["two pointers"], "pred": []}
+{"set": "golden", "id": "2000/E", "true": [], "pred": []}
+{"set": "golden", "id": "2000/F", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2000/G", "true": ["graphs"], "pred": []}
+{"set": "golden", "id": "2000/H", "true": [], "pred": ["sortings"]}
+{"set": "golden", "id": "2013/A", "true": [], "pred": []}
+{"set": "golden", "id": "2013/B", "true": [], "pred": []}
+{"set": "golden", "id": "2013/C", "true": [], "pred": []}
+{"set": "golden", "id": "2013/D", "true": [], "pred": []}
+{"set": "golden", "id": "2013/E", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2013/F1", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2013/F2", "true": [], "pred": []}
+{"set": "golden", "id": "2025/A", "true": ["two pointers"], "pred": []}
+{"set": "golden", "id": "2025/B", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2025/C", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "golden", "id": "2025/D", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2025/E", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2025/F", "true": ["graphs", "dp"], "pred": ["graphs"]}
+{"set": "golden", "id": "2025/G", "true": [], "pred": []}
+{"set": "golden", "id": "2046/A", "true": ["sortings"], "pred": []}
+{"set": "golden", "id": "2046/B", "true": ["sortings"], "pred": []}
+{"set": "golden", "id": "2046/C", "true": ["sortings", "two pointers"], "pred": []}
+{"set": "golden", "id": "2046/D", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "golden", "id": "2046/E1", "true": [], "pred": []}
+{"set": "golden", "id": "2046/E2", "true": [], "pred": []}
+{"set": "golden", "id": "2046/F1", "true": [], "pred": []}
+{"set": "golden", "id": "2046/F2", "true": [], "pred": []}
+{"set": "golden", "id": "2045/A", "true": [], "pred": []}
+{"set": "golden", "id": "2045/B", "true": [], "pred": ["graphs"]}
+{"set": "golden", "id": "2045/C", "true": [], "pred": ["two pointers"]}
+{"set": "golden", "id": "2045/D", "true": [], "pred": []}
+{"set": "golden", "id": "2045/E", "true": [], "pred": []}
+{"set": "golden", "id": "2045/F", "true": [], "pred": ["dp"]}
+{"set": "golden", "id": "2045/G", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "golden", "id": "2045/H", "true": ["sortings", "dp"], "pred": []}
+{"set": "golden", "id": "2045/I", "true": [], "pred": []}
+{"set": "golden", "id": "2045/J", "true": [], "pred": []}
+{"set": "golden", "id": "2045/K", "true": [], "pred": []}
+{"set": "golden", "id": "2045/L", "true": [], "pred": []}
+{"set": "golden", "id": "2045/M", "true": ["graphs"], "pred": []}
+{"set": "golden", "id": "2062/A", "true": [], "pred": []}
+{"set": "golden", "id": "2062/B", "true": [], "pred": []}
+{"set": "golden", "id": "2062/C", "true": [], "pred": []}
+{"set": "golden", "id": "2062/D", "true": ["graphs", "dp"], "pred": []}
+{"set": "golden", "id": "2062/E1", "true": ["graphs"], "pred": []}
+{"set": "golden", "id": "2062/E2", "true": ["graphs"], "pred": []}
+{"set": "golden", "id": "2062/F", "true": ["sortings", "graphs", "dp"], "pred": []}
+{"set": "golden", "id": "2062/G", "true": ["graphs"], "pred": []}
+{"set": "golden", "id": "2062/H", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2066/A", "true": ["graphs"], "pred": []}
+{"set": "golden", "id": "2066/B", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2066/C", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2066/D1", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2066/D2", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2066/E", "true": [], "pred": []}
+{"set": "golden", "id": "2066/F", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2039/A", "true": [], "pred": []}
+{"set": "golden", "id": "2039/B", "true": [], "pred": []}
+{"set": "golden", "id": "2039/C1", "true": [], "pred": []}
+{"set": "golden", "id": "2039/C2", "true": [], "pred": []}
+{"set": "golden", "id": "2039/D", "true": [], "pred": []}
+{"set": "golden", "id": "2039/E", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2039/F1", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2039/F2", "true": ["dp"], "pred": ["dp"]}
+{"set": "golden", "id": "2039/G", "true": [], "pred": []}
+{"set": "golden", "id": "2039/H1", "true": ["sortings"], "pred": []}
+{"set": "golden", "id": "2039/H2", "true": ["sortings"], "pred": []}
+{"set": "golden", "id": "2026/A", "true": [], "pred": []}
+{"set": "golden", "id": "2026/B", "true": [], "pred": []}
+{"set": "golden", "id": "2026/C", "true": [], "pred": []}
+{"set": "golden", "id": "2026/D", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2026/E", "true": ["graphs"], "pred": []}
+{"set": "golden", "id": "2026/F", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2049/A", "true": [], "pred": []}
+{"set": "golden", "id": "2049/B", "true": [], "pred": ["sortings"]}
+{"set": "golden", "id": "2049/C", "true": [], "pred": []}
+{"set": "golden", "id": "2049/D", "true": ["dp"], "pred": []}
+{"set": "golden", "id": "2049/E", "true": [], "pred": []}
+{"set": "golden", "id": "2049/F", "true": [], "pred": []}

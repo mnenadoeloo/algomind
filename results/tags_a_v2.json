@@ -1,0 +1,46 @@
+{
+  "golden": {
+    "llm": {
+      "n": 100,
+      "micro_f1": 0.127,
+      "macro_f1": 0.107,
+      "topics": {
+        "sortings": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 10
+        },
+        "two pointers": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 10
+        },
+        "graphs": {
+          "precision": 1.0,
+          "recall": 0.214,
+          "f1": 0.353,
+          "support": 14
+        },
+        "dp": {
+          "precision": 1.0,
+          "recall": 0.04,
+          "f1": 0.077,
+          "support": 25
+        }
+      }
+    },
+    "cost": {
+      "tokens": 31729,
+      "errors": 0,
+      "first_error": null,
+      "truncated": 0,
+      "truncated_reply_tail": null,
+      "llm_extra": "{\"chat_template_kwargs\":{\"enable_thinking\":false}}",
+      "latency_median_s": 0.17,
+      "latency_p95_s": 0.25
+    },
+    "prompt": "v2"
+  }
+}

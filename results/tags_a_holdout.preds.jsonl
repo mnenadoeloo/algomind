@@ -1,0 +1,57 @@
+{"set": "holdout", "id": "2067/A", "true": [], "pred": []}
+{"set": "holdout", "id": "2067/B", "true": ["sortings", "dp"], "pred": ["sortings"]}
+{"set": "holdout", "id": "2067/C", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2033/A", "true": [], "pred": []}
+{"set": "holdout", "id": "2033/B", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2033/C", "true": ["two pointers", "dp"], "pred": []}
+{"set": "holdout", "id": "2033/D", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2033/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "holdout", "id": "2033/F", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2033/G", "true": ["dp"], "pred": ["graphs", "dp"]}
+{"set": "holdout", "id": "2060/A", "true": [], "pred": []}
+{"set": "holdout", "id": "2060/B", "true": ["sortings"], "pred": ["sortings"]}
+{"set": "holdout", "id": "2060/C", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "holdout", "id": "2060/D", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2060/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "holdout", "id": "2060/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2060/G", "true": ["sortings", "dp"], "pred": ["sortings"]}
+{"set": "holdout", "id": "2048/A", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2048/B", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2048/C", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2048/D", "true": ["sortings", "two pointers"], "pred": ["sortings", "dp"]}
+{"set": "holdout", "id": "2048/E", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "holdout", "id": "2048/F", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2048/G", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2048/H", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2048/I1", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2048/I2", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2037/A", "true": [], "pred": []}
+{"set": "holdout", "id": "2037/B", "true": [], "pred": ["sortings"]}
+{"set": "holdout", "id": "2037/C", "true": [], "pred": ["graphs"]}
+{"set": "holdout", "id": "2037/D", "true": ["two pointers"], "pred": ["dp"]}
+{"set": "holdout", "id": "2037/E", "true": ["two pointers", "dp"], "pred": []}
+{"set": "holdout", "id": "2037/F", "true": ["sortings", "two pointers"], "pred": ["sortings", "two pointers"]}
+{"set": "holdout", "id": "2037/G", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2047/A", "true": [], "pred": []}
+{"set": "holdout", "id": "2047/B", "true": [], "pred": ["sortings"]}
+{"set": "holdout", "id": "2027/A", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2027/B", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2027/C", "true": ["graphs", "dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2027/D1", "true": ["two pointers", "graphs", "dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2027/D2", "true": ["two pointers", "dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2027/E1", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2027/E2", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2041/A", "true": ["sortings"], "pred": []}
+{"set": "holdout", "id": "2041/B", "true": [], "pred": []}
+{"set": "holdout", "id": "2041/C", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2041/D", "true": ["graphs"], "pred": []}
+{"set": "holdout", "id": "2041/E", "true": [], "pred": []}
+{"set": "holdout", "id": "2041/F", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2041/G", "true": [], "pred": ["graphs"]}
+{"set": "holdout", "id": "2041/H", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2041/I", "true": ["sortings"], "pred": ["dp"]}
+{"set": "holdout", "id": "2041/J", "true": ["dp"], "pred": ["dp"]}
+{"set": "holdout", "id": "2041/K", "true": ["graphs"], "pred": ["graphs"]}
+{"set": "holdout", "id": "2041/L", "true": [], "pred": ["dp"]}
+{"set": "holdout", "id": "2041/M", "true": ["two pointers"], "pred": ["sortings"]}
+{"set": "holdout", "id": "2041/N", "true": [], "pred": ["graphs", "dp"]}

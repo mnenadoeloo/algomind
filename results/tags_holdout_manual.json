@@ -1,0 +1,322 @@
+{
+ "Правила": {
+  "manual": {
+   "n": 57,
+   "micro_f1": 0.286,
+   "macro_f1": 0.25,
+   "topics": {
+    "sortings": {
+     "precision": 0.25,
+     "recall": 0.25,
+     "f1": 0.25,
+     "support": 4
+    },
+    "two pointers": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "graphs": {
+     "precision": 0.667,
+     "recall": 0.571,
+     "f1": 0.615,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.333,
+     "recall": 0.083,
+     "f1": 0.133,
+     "support": 12
+    }
+   }
+  },
+  "cf_tags": {
+   "n": 57,
+   "micro_f1": 0.197,
+   "macro_f1": 0.214,
+   "topics": {
+    "sortings": {
+     "precision": 0.25,
+     "recall": 0.125,
+     "f1": 0.167,
+     "support": 8
+    },
+    "two pointers": {
+     "precision": 0.167,
+     "recall": 0.111,
+     "f1": 0.133,
+     "support": 9
+    },
+    "graphs": {
+     "precision": 0.5,
+     "recall": 0.429,
+     "f1": 0.462,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.333,
+     "recall": 0.056,
+     "f1": 0.095,
+     "support": 18
+    }
+   }
+  }
+ },
+ "TF-IDF+LR": {
+  "manual": {
+   "n": 57,
+   "micro_f1": 0.471,
+   "macro_f1": 0.374,
+   "topics": {
+    "sortings": {
+     "precision": 0.154,
+     "recall": 0.5,
+     "f1": 0.235,
+     "support": 4
+    },
+    "two pointers": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "graphs": {
+     "precision": 0.714,
+     "recall": 0.714,
+     "f1": 0.714,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.429,
+     "recall": 0.75,
+     "f1": 0.545,
+     "support": 12
+    }
+   }
+  },
+  "cf_tags": {
+   "n": 57,
+   "micro_f1": 0.437,
+   "macro_f1": 0.397,
+   "topics": {
+    "sortings": {
+     "precision": 0.231,
+     "recall": 0.375,
+     "f1": 0.286,
+     "support": 8
+    },
+    "two pointers": {
+     "precision": 0.5,
+     "recall": 0.222,
+     "f1": 0.308,
+     "support": 9
+    },
+    "graphs": {
+     "precision": 0.429,
+     "recall": 0.429,
+     "f1": 0.429,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.524,
+     "recall": 0.611,
+     "f1": 0.564,
+     "support": 18
+    }
+   }
+  }
+ },
+ "LLM v1 (условие)": {
+  "manual": {
+   "n": 57,
+   "micro_f1": 0.541,
+   "macro_f1": 0.446,
+   "topics": {
+    "sortings": {
+     "precision": 0.444,
+     "recall": 1.0,
+     "f1": 0.615,
+     "support": 4
+    },
+    "two pointers": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "graphs": {
+     "precision": 0.625,
+     "recall": 0.714,
+     "f1": 0.667,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.344,
+     "recall": 0.917,
+     "f1": 0.5,
+     "support": 12
+    }
+   }
+  },
+  "cf_tags": {
+   "n": 57,
+   "micro_f1": 0.559,
+   "macro_f1": 0.541,
+   "topics": {
+    "sortings": {
+     "precision": 0.667,
+     "recall": 0.75,
+     "f1": 0.706,
+     "support": 8
+    },
+    "two pointers": {
+     "precision": 1.0,
+     "recall": 0.222,
+     "f1": 0.364,
+     "support": 9
+    },
+    "graphs": {
+     "precision": 0.5,
+     "recall": 0.571,
+     "f1": 0.533,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.438,
+     "recall": 0.778,
+     "f1": 0.56,
+     "support": 18
+    }
+   }
+  }
+ },
+ "v4+разбор": {
+  "manual": {
+   "n": 57,
+   "micro_f1": 0.579,
+   "macro_f1": 0.462,
+   "topics": {
+    "sortings": {
+     "precision": 0.333,
+     "recall": 1.0,
+     "f1": 0.5,
+     "support": 4
+    },
+    "two pointers": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "graphs": {
+     "precision": 0.583,
+     "recall": 1.0,
+     "f1": 0.737,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.458,
+     "recall": 0.917,
+     "f1": 0.611,
+     "support": 12
+    }
+   }
+  },
+  "cf_tags": {
+   "n": 57,
+   "micro_f1": 0.568,
+   "macro_f1": 0.569,
+   "topics": {
+    "sortings": {
+     "precision": 0.417,
+     "recall": 0.625,
+     "f1": 0.5,
+     "support": 8
+    },
+    "two pointers": {
+     "precision": 0.8,
+     "recall": 0.444,
+     "f1": 0.571,
+     "support": 9
+    },
+    "graphs": {
+     "precision": 0.5,
+     "recall": 0.857,
+     "f1": 0.632,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.5,
+     "recall": 0.667,
+     "f1": 0.571,
+     "support": 18
+    }
+   }
+  }
+ },
+ "Теги CF": {
+  "manual": {
+   "n": 57,
+   "micro_f1": 0.554,
+   "macro_f1": 0.451,
+   "topics": {
+    "sortings": {
+     "precision": 0.375,
+     "recall": 0.75,
+     "f1": 0.5,
+     "support": 4
+    },
+    "two pointers": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0
+    },
+    "graphs": {
+     "precision": 0.571,
+     "recall": 0.571,
+     "f1": 0.571,
+     "support": 7
+    },
+    "dp": {
+     "precision": 0.611,
+     "recall": 0.917,
+     "f1": 0.733,
+     "support": 12
+    }
+   }
+  },
+  "cf_tags": {
+   "n": 57,
+   "micro_f1": 1.0,
+   "macro_f1": 1.0,
+   "topics": {
+    "sortings": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 8
+    },
+    "two pointers": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 9
+    },
+    "graphs": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 7
+    },
+    "dp": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 18
+    }
+   }
+  }
+ }
+}

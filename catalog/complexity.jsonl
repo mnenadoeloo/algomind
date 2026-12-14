@@ -1,0 +1,45 @@
+{"id": "const_ends", "label": "1", "code": "def solve(a):\n    return a[0] + a[-1]\n"}
+{"id": "const_loop", "label": "1", "code": "def solve(a):\n    x = 0\n    for i in range(10):\n        x += a[i % len(a)]\n    return x\n"}
+{"id": "const_len", "label": "1", "code": "def solve(a):\n    return len(a) % 2 == 0\n"}
+{"id": "const_max3", "label": "1", "code": "def solve(a):\n    return max(a[0], a[1], a[2])\n"}
+{"id": "binary_search", "label": "log n", "code": "def solve(a):\n    lo, hi, t = 0, len(a), a[len(a) // 3]\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if a[mid] < t:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo\n"}
+{"id": "double_until", "label": "log n", "code": "def solve(a):\n    i, c = 1, 0\n    while i < len(a):\n        i *= 2\n        c += 1\n    return c\n"}
+{"id": "halve_until", "label": "log n", "code": "def solve(a):\n    n, c = len(a), 0\n    while n > 1:\n        n //= 2\n        c += 1\n    return c\n"}
+{"id": "bisect_call", "label": "log n", "code": "import bisect\n\n\ndef solve(a):\n    return bisect.bisect_left(a, a[len(a) // 2])\n"}
+{"id": "sum_loop", "label": "n", "code": "def solve(a):\n    s = 0\n    for x in a:\n        s += x\n    return s\n"}
+{"id": "count_positive", "label": "n", "code": "def solve(a):\n    return sum(1 for x in a if x % 2 == 0)\n"}
+{"id": "prefix_sums", "label": "n", "code": "def solve(a):\n    p = [0]\n    for x in a:\n        p.append(p[-1] + x)\n    return p[-1]\n"}
+{"id": "builtin_sum", "label": "n", "code": "def solve(a):\n    return sum(a)\n"}
+{"id": "max_loop", "label": "n", "code": "def solve(a):\n    m = a[0]\n    for x in a:\n        if x > m:\n            m = x\n    return m\n"}
+{"id": "two_pointers", "label": "n", "code": "def solve(a):\n    i, j, c = 0, len(a) - 1, 0\n    while i < j:\n        if a[i] + a[j] < a[len(a) // 2]:\n            i += 1\n        else:\n            j -= 1\n        c += 1\n    return c\n"}
+{"id": "dict_count", "label": "n", "code": "def solve(a):\n    d = {}\n    for x in a:\n        d[x % 100] = d.get(x % 100, 0) + 1\n    return len(d)\n"}
+{"id": "set_size", "label": "n", "code": "def solve(a):\n    return len(set(a))\n"}
+{"id": "squares", "label": "n", "code": "def solve(a):\n    return [x * x for x in a][-1]\n"}
+{"id": "reverse_slice", "label": "n", "code": "def solve(a):\n    return a[::-1][0]\n"}
+{"id": "join_str", "label": "n", "code": "def solve(a):\n    return len(''.join(map(str, a)))\n"}
+{"id": "const_inner", "label": "n", "code": "def solve(a):\n    c = 0\n    for x in a:\n        for j in range(3):\n            c += x * j\n    return c\n"}
+{"id": "any_negative", "label": "n", "code": "def solve(a):\n    return any(x < 0 for x in a)\n"}
+{"id": "set_membership", "label": "n", "code": "def solve(a):\n    seen, c = set(), 0\n    for x in a:\n        if x in seen:\n            c += 1\n        seen.add(x)\n    return c\n"}
+{"id": "sorted_call", "label": "n log n", "code": "def solve(a):\n    return sorted(a, reverse=True)[0]\n"}
+{"id": "sort_scan", "label": "n log n", "code": "def solve(a):\n    b = sorted(a)\n    c = 0\n    for i in range(1, len(b)):\n        if b[i] == b[i - 1]:\n            c += 1\n    return c\n"}
+{"id": "heap_all", "label": "n log n", "code": "import heapq\n\n\ndef solve(a):\n    h = a[:]\n    heapq.heapify(h)\n    s = 0\n    while h:\n        s += heapq.heappop(h)\n    return s\n"}
+{"id": "merge_sort", "label": "n log n", "code": "def solve(a):\n    def sort(x):\n        if len(x) <= 1:\n            return x\n        m = len(x) // 2\n        l, r = sort(x[:m]), sort(x[m:])\n        out, i, j = [], 0, 0\n        while i < len(l) and j < len(r):\n            if l[i] <= r[j]:\n                out.append(l[i])\n                i += 1\n            else:\n                out.append(r[j])\n                j += 1\n        return out + l[i:] + r[j:]\n\n    return sort(a)[0]\n"}
+{"id": "sort_pairs", "label": "n log n", "code": "def solve(a):\n    return sorted((x % 7, x) for x in a)[0]\n"}
+{"id": "sorted_set", "label": "n log n", "code": "def solve(a):\n    return sorted(set(a))[0]\n"}
+{"id": "bisect_each", "label": "n log n", "code": "import bisect\n\n\ndef solve(a):\n    s = sorted(a)\n    c = 0\n    for x in a:\n        c += bisect.bisect_left(s, x)\n    return c\n"}
+{"id": "heap_push", "label": "n log n", "code": "import heapq\n\n\ndef solve(a):\n    h = []\n    for x in a:\n        heapq.heappush(h, x)\n    return h[0]\n"}
+{"id": "binary_each", "label": "n log n", "code": "def solve(a):\n    c = 0\n    for t in a:\n        lo, hi = 0, len(a)\n        while lo < hi:\n            mid = (lo + hi) // 2\n            if a[mid] < t:\n                lo = mid + 1\n            else:\n                hi = mid\n        c += lo\n    return c\n"}
+{"id": "pairs", "label": "n^2", "code": "def solve(a):\n    c = 0\n    for i in range(len(a)):\n        for j in range(i + 1, len(a)):\n            if a[i] + a[j] == 7:\n                c += 1\n    return c\n"}
+{"id": "bubble", "label": "n^2", "code": "def solve(a):\n    b = a[::-1]\n    for i in range(len(b)):\n        for j in range(len(b) - 1 - i):\n            if b[j] > b[j + 1]:\n                b[j], b[j + 1] = b[j + 1], b[j]\n    return b[0]\n"}
+{"id": "hidden_count", "label": "n^2", "code": "def solve(a):\n    c = 0\n    for x in a:\n        if a.count(x) > 1:\n            c += 1\n    return c\n"}
+{"id": "hidden_slice_sum", "label": "n^2", "code": "def solve(a):\n    s = 0\n    for i in range(len(a)):\n        s += sum(a[:i])\n    return s\n"}
+{"id": "hidden_insert_front", "label": "n^2", "code": "def solve(a):\n    r = []\n    for x in a:\n        r.insert(0, x)\n    return r[0]\n"}
+{"id": "hidden_list_in", "label": "n^2", "code": "def solve(a):\n    c = 0\n    for x in a[::-1]:\n        if x in a:\n            c += 1\n    return c\n"}
+{"id": "selection_sort", "label": "n^2", "code": "def solve(a):\n    b = a[::-1]\n    for i in range(len(b)):\n        m = i\n        for j in range(i, len(b)):\n            if b[j] < b[m]:\n                m = j\n        b[i], b[m] = b[m], b[i]\n    return b[0]\n"}
+{"id": "grid_fill", "label": "n^2", "code": "def solve(a):\n    n = len(a)\n    g = [[0] * n for _ in range(n)]\n    for i in range(n):\n        for j in range(n):\n            g[i][j] = a[i] ^ a[j]\n    return g[-1][-1]\n"}
+{"id": "triple_loop", "label": "n^3", "code": "def solve(a):\n    n, c = len(a), 0\n    for i in range(n):\n        for j in range(n):\n            for k in range(n):\n                c += 1\n    return c\n"}
+{"id": "floyd", "label": "n^3", "code": "def solve(a):\n    n = len(a)\n    d = [[(a[i] + a[j]) % 9 + 1 for j in range(n)] for i in range(n)]\n    for k in range(n):\n        for i in range(n):\n            for j in range(n):\n                d[i][j] = min(d[i][j], d[i][k] + d[k][j])\n    return d[0][-1]\n"}
+{"id": "matmul", "label": "n^3", "code": "def solve(a):\n    n = len(a)\n    m = [[(i * j) % 5 for j in range(n)] for i in range(n)]\n    r = [[0] * n for _ in range(n)]\n    for i in range(n):\n        for j in range(n):\n            for k in range(n):\n                r[i][j] += m[i][k] * m[k][j]\n    return r[0][0]\n"}
+{"id": "subsets_rec", "label": "2^n", "code": "def solve(a):\n    def go(i):\n        if i == len(a):\n            return 1\n        return go(i + 1) + go(i + 1)\n\n    return go(0)\n"}
+{"id": "fib_naive", "label": "2^n", "code": "def fib(n):\n    return n if n < 2 else fib(n - 1) + fib(n - 2)\n\n\ndef solve(a):\n    return fib(len(a))\n"}
+{"id": "masks", "label": "2^n", "code": "def solve(a):\n    n, c = len(a), 0\n    for mask in range(1 << n):\n        for i in range(n):\n            if mask >> i & 1:\n                c += 1\n    return c\n"}
