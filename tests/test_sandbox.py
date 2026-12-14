@@ -24,3 +24,23 @@ def test_no_network():
 
 def test_memory_limit():
     assert sandbox.run("x = bytearray(10**9)", "")[0] == "runtime_error"
+
+
+def test_endless_output_is_cut_off():
+    status, out, _ = sandbox.run("while True: print('x' * 10000)", "")
+    assert status != "ok" and len(out) <= sandbox.OUTPUT_LIMIT
+
+
+def test_code_cannot_see_server_processes():
+    if sandbox.NETWORK_ISOLATED:
+        assert sandbox.run("import os; print(os.getpid())", "")[1].strip() == "1"
+
+
+def test_code_cannot_replace_its_output():
+    code = (
+        "import os\n"
+        "if os.path.exists('stdout'): os.remove('stdout')\n"
+        "os.mkfifo('stdout')\n"
+        "print(1)"
+    )
+    assert sandbox.run(code, "")[:2] == ("ok", "1\n")
